@@ -1,16 +1,21 @@
 jurisdiction,identifier,title,kind,stage,stage_date,effective_date,topics,url
+Delaware,HB42,An Act To Amend Title 6 Of The Delaware Code Relating To Children And Chatbots.,bill,unknown,,,chatbots-disclosure|privacy,https://aithreads.org/laws/de-hb42-2027-1982
 Montana,LC4643,Montana AI financial protection and accountability act,bill,unknown,,,other,https://aithreads.org/laws/mt-lc4643-2027-1967
+New York,A9581,Requires covered businesses to annually report to the department of labor regarding the impact of artificial intelligence on hiring and the nature of artificial intelligence use for the previous year; requires the department of labor to file an annual report on the impact of artificial intelligence on hiring and the nature of artificial intelligence use in the state; establishes penalties for covered business that fail to submit such reports.,bill,vetoed,2026-12-19,,hiring,https://aithreads.org/laws/ny-a9581-2025-1980
+New York,A6578,"Establishes the artificial intelligence training data transparency act requiring developers of generative artificial intelligence models or services to post on the developer's website information regarding the data used by the developer to train the generative artificial intelligence model or service, including a high-level summary of the datasets used in the development of such system or service.",bill,signed,2026-12-19,,copyright|other,https://aithreads.org/laws/ny-a6578-2025-1978
+New York,S8451,"Enacts the ""New York fundamental artificial intelligence requirements in (FAIR) news act""; provides transparency requirements for news media content composed, authored, or otherwise created through generative AI.",bill,vetoed,2026-12-19,,chatbots-disclosure,https://aithreads.org/laws/ny-s8451-2025-1977
+Indiana,HB1049,Landlord use of artificial intelligence technology.,bill,unknown,,,other,https://aithreads.org/laws/in-hb1049-2027-1935
+Texas,SB594,Relating to the legal status of artificial intelligence systems and to civil liability for harm caused by artificial intelligence systems.,bill,introduced,2026-12-18,,other,https://aithreads.org/laws/tx-sb594-2027-1981
 Arizona,HB2021,artificial intelligence; governmental use; rights,bill,introduced,2026-12-18,,government-use,https://aithreads.org/laws/az-hb2021-2027-1962
 Arizona,HB2024,artificial intelligence; digital watermarks,bill,introduced,2026-12-18,,deepfakes|other,https://aithreads.org/laws/az-hb2024-2027-1961
-Montana,SB24,Revise infrastructure controlled by critical artificial intelligence system laws,bill,in_committee,2026-12-18,,high-risk-ai|other,https://aithreads.org/laws/mt-sb24-2027-1960
+Montana,SB24,Revise infrastructure controlled by critical artificial intelligence system laws,bill,in_committee,2026-12-18,,government-use|high-risk-ai|other,https://aithreads.org/laws/mt-sb24-2027-1960
 Texas,SB594,Relating to the legal status of artificial intelligence systems and to civil liability for harm caused by artificial intelligence systems.,bill,introduced,2026-12-18,,other,https://aithreads.org/laws/tx-sb594-90r-1959
 New Jersey,A5976,Concerns certain uses of artificial intelligence and automated decision tools by institutions of higher education.,bill,unknown,,,hiring|other,https://aithreads.org/laws/nj-a5976-222-1946
 Indiana,HB1057,Ban on employer use of automated decision systems.,bill,unknown,,,hiring|other,https://aithreads.org/laws/in-hb1057-2027-1940
-Indiana,HB1049,Landlord use of artificial intelligence technology.,bill,unknown,,,other,https://aithreads.org/laws/in-hb1049-2027-1935
 United States,S6032,"A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",bill,introduced,2026-12-17,,other,https://aithreads.org/laws/us-s6032-119-1956
 United States,S6035,"A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes.",bill,introduced,2026-12-17,,other,https://aithreads.org/laws/us-s6035-119-1955
 United States,S6062,"A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",bill,introduced,2026-12-17,,government-use|healthcare-ai,https://aithreads.org/laws/us-s6062-119-1954
-New Jersey,A3058,Establishes Deepfake Technology Unit in DLPS. *,bill,passed_chamber,2026-12-17,,deepfakes,https://aithreads.org/laws/nj-a3058-222-1951
+New Jersey,A3058,Establishes Deepfake Technology Unit in DLPS. *,bill,passed_chamber,2026-12-17,,deepfakes|government-use,https://aithreads.org/laws/nj-a3058-222-1951
 South Carolina,H3743,AI Use in Public Schools,bill,in_committee,2026-12-17,,other,https://aithreads.org/laws/sc-h3743-2027-1948
 Washington,SB5120,Concerning the use of artificial intelligence to respond to 911 and 988 calls.,bill,introduced,2026-12-17,,government-use|other,https://aithreads.org/laws/wa-sb5120-2027-1947
 New Jersey,A3076,Requires AG to study use of artificial intelligence for certain law enforcement purposes and issue report.,bill,passed_chamber,2026-12-17,,government-use|other,https://aithreads.org/laws/nj-a3076-222-1945
@@ -18,7 +23,7 @@ United States,HR11563,"To authorize appropriations for the Center for AI Standar
 United States,HR11554,"To require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",bill,in_committee,2026-12-17,,other,https://aithreads.org/laws/us-hr11554-119-1943
 United States,HR11568,"To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for other purposes.",bill,in_committee,2026-12-17,,other,https://aithreads.org/laws/us-hr11568-119-1942
 United States,HR11577,"To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",bill,in_committee,2026-12-17,,other,https://aithreads.org/laws/us-hr11577-119-1941
-New Jersey,A759,Requires AG to study law enforcement use of facial recognition technology and issue report with recommendations for Statewide policy.,bill,passed_chamber,2026-12-17,,other,https://aithreads.org/laws/nj-a759-222-1937
+New Jersey,A759,Requires AG to study law enforcement use of facial recognition technology and issue report with recommendations for Statewide policy.,bill,passed_chamber,2026-12-17,,government-use|other|privacy,https://aithreads.org/laws/nj-a759-222-1937
 Washington,HB1106,Concerning automated decision systems.,bill,introduced,2026-12-17,,other,https://aithreads.org/laws/wa-hb1106-2027-1931
 Utah,HB132,Artificial Intelligence in Criminal Sentencing Amendments,bill,unknown,,,other,https://aithreads.org/laws/ut-hb132-2027-1615
 Washington,SB5103,Integrating artificial intelligence literacy in public schools.,bill,unknown,,,other,https://aithreads.org/laws/wa-sb5103-2027-1614
@@ -194,7 +199,7 @@ United States,HR7532,Federal AI Governance and Transparency Act,bill,expired,,,g
 United States,HR8005,Child Exploitation and Artificial Intelligence Expert Commission Act of 2024,bill,expired,,,government-use|other,https://aithreads.org/laws/us-hr8005-118-928
 United States,HR8128,AI for Consumer Product Safety Act,bill,expired,,,government-use|other,https://aithreads.org/laws/us-hr8128-116-926
 United States,HR7603,"To direct the Secretary of Defense to ensure that the audit of the financial statements of the Department of Defense for fiscal year 2024 is conducted using technology that uses artificial intelligence, and for other purposes.",bill,expired,,,government-use|other,https://aithreads.org/laws/us-hr7603-118-925
-United States,HR5584,LIFT AI Act,bill,passed,2026-12-14,,government-use|other,https://aithreads.org/laws/us-hr5584-119-924
+United States,HR5584,LIFT AI Act,bill,passed_chamber,2026-12-14,,government-use|other,https://aithreads.org/laws/us-hr5584-119-924
 United States,S2120,United States–Israel Artificial Intelligence Center Act,bill,expired,,,other,https://aithreads.org/laws/us-s2120-117-922
 United States,S3891,Advancing Artificial Intelligence Research Act of 2020,bill,expired,,,government-use|other,https://aithreads.org/laws/us-s3891-116-919
 United States,S847,Commercial Facial Recognition Privacy Act of 2019,bill,expired,,,privacy,https://aithreads.org/laws/us-s847-116-917
@@ -205,7 +210,7 @@ United States,S1705,Artificial Intelligence Capabilities and Transparency Act of
 United States,S4394,NSF AI Education Act of 2024,bill,expired,,,other,https://aithreads.org/laws/us-s4394-118-905
 United States,HRES1250,Expressing the sense of the House of Representatives with respect to the principles that should guide the national artificial intelligence strategy of the United States.,bill,expired,,,government-use|other,https://aithreads.org/laws/us-hres1250-116-903
 United States,HR6092,Facial Recognition Act of 2023,bill,expired,,,government-use|other,https://aithreads.org/laws/us-hr6092-118-901
-United States,HR2385,CREATE AI Act of 2026,bill,passed,2026-12-14,,government-use|high-risk-ai|other,https://aithreads.org/laws/us-hr2385-119-889
+United States,HR2385,CREATE AI Act of 2026,bill,passed_chamber,2026-12-14,,government-use|high-risk-ai|other,https://aithreads.org/laws/us-hr2385-119-889
 Montana,LC3581,Generally revise laws related to artificial intelligence,bill,unknown,,,other,https://aithreads.org/laws/mt-lc3581-2027-111
 United States,courtlistener-docket-75307458,"Great Bowery Inc d/b/a Trunk Archive v. Goodfire AI, Inc",case,unknown,,,copyright,https://aithreads.org/laws/us-courtlistener-docket-75307458-872
 United States,courtlistener-docket-75144728,Doe 7 v. X. AI Corp.,case,unknown,,,,https://aithreads.org/laws/us-courtlistener-docket-75144728-852
@@ -281,7 +286,7 @@ United States,S5927,"A bill to amend title 17, United States Code, to clarify fa
 United States,SRES995,"A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",bill,in_committee,2026-12-10,,other,https://aithreads.org/laws/us-sres995-119-1021
 United States,HR11337,Stop Medical Deepfakes Act,bill,in_committee,2026-12-10,,deepfakes|healthcare-ai,https://aithreads.org/laws/us-hr11337-119-1020
 United States,HRES1694,"Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",bill,in_committee,2026-12-10,,other,https://aithreads.org/laws/us-hres1694-119-1019
-United States,S5171,Children's Artificial Intelligence Toy Safety Act of 2026,bill,passed,2026-12-10,,high-risk-ai|other|privacy,https://aithreads.org/laws/us-s5171-119-939
+United States,S5171,Children's Artificial Intelligence Toy Safety Act of 2026,bill,passed_chamber,2026-12-10,,high-risk-ai|other|privacy,https://aithreads.org/laws/us-s5171-119-939
 New Jersey,SJR167,Urges Google to allow school districts to disable artificial intelligence in educational technology products without loss of access to other products.,bill,in_committee,2026-12-10,,other,https://aithreads.org/laws/nj-sjr167-2026-146
 New Jersey,S5078,Establishes the Artificial Intelligence Data Center Impact Study Commission in DCA.,bill,in_committee,2026-12-10,,other,https://aithreads.org/laws/nj-s5078-2026-140
 New Jersey,AJR204,Urges Google to allow school districts to disable artificial intelligence in educational technology products without loss of access to other products.,bill,in_committee,2026-12-10,,other,https://aithreads.org/laws/nj-ajr204-222-115
@@ -333,21 +338,21 @@ California,SB1000,California AI Transparency Act.,bill,effective,2026-09-30,2026
 California,SB951,Employment: technological displacement: notice.,bill,signed,2026-09-30,2027-01-01,hiring|other,https://aithreads.org/laws/ca-sb951-2025-1689
 California,SB947,Employment: automated decision systems.,bill,signed,2026-09-30,2027-07-01,government-use|high-risk-ai|hiring|privacy,https://aithreads.org/laws/ca-sb947-2025-1688
 California,SB574,"Attorneys, arbitrators, judicial officers, and alternative resolution providers.",bill,signed,2026-09-30,2027-01-01,,https://aithreads.org/laws/ca-sb574-2025-1684
-California,SB503,Health care services: artificial intelligence.,bill,signed,2026-09-30,2027-01-01,healthcare-ai,https://aithreads.org/laws/ca-sb503-2025-1682
-California,AB2713,California AI Transparency Act: system provenance data.,bill,signed,2026-09-30,2027-01-01,chatbots-disclosure,https://aithreads.org/laws/ca-ab2713-2025-1679
-California,AB2392,Public postsecondary education: generative artificial intelligence systems: procurement standards: training.,bill,signed,2026-09-30,2027-01-01,government-use|other,https://aithreads.org/laws/ca-ab2392-2025-1677
+California,SB503,Health care services: artificial intelligence.,bill,signed,2026-09-30,2027-01-01,healthcare-ai|high-risk-ai,https://aithreads.org/laws/ca-sb503-2025-1682
+California,AB2713,California AI Transparency Act: system provenance data.,bill,signed,2026-09-30,2027-01-01,chatbots-disclosure|deepfakes|gpai|privacy,https://aithreads.org/laws/ca-ab2713-2025-1679
+California,AB2392,Public postsecondary education: generative artificial intelligence systems: procurement standards: training.,bill,signed,2026-09-30,2027-01-01,government-use|gpai|other|privacy,https://aithreads.org/laws/ca-ab2392-2025-1677
 California,AB1979,Health care services: artificial intelligence.,bill,signed,2026-09-30,2027-01-01,healthcare-ai,https://aithreads.org/laws/ca-ab1979-2025-1674
-California,AB1883,Workplace surveillance tools.,bill,signed,2026-09-30,2027-01-01,hiring|other|privacy,https://aithreads.org/laws/ca-ab1883-2025-1673
-California,AB1331,Workplace surveillance.,bill,signed,2026-09-30,2027-01-01,hiring|privacy,https://aithreads.org/laws/ca-ab1331-2025-1669
+California,AB1883,Workplace surveillance tools.,bill,signed,2026-09-30,2027-01-01,government-use|high-risk-ai|hiring|other|privacy,https://aithreads.org/laws/ca-ab1883-2025-1673
+California,AB1331,Workplace surveillance.,bill,signed,2026-09-30,2027-01-01,hiring|other|privacy,https://aithreads.org/laws/ca-ab1331-2025-1669
 United States,USCOURTS-cand-3_25-cv-07170-0,"Artificial Intelligence Industry Association, Inc. v. Osaro, Inc.",case,published,2026-09-30,,other,https://aithreads.org/laws/us-uscourts-cand-3-25-cv-07170-0-1552
-Pennsylvania,HB1925,"An Act amending Titles 35 (Health and Safety), 40 (Insurance) and 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, providing for artificial intelligence in facilities, for artificial intelligence use by insurers and for artificial intelligence use by MA or CHIP managed care plans; imposing duties on the Department of Health, the Insurance Department and the Department of Human Services; and imposing penalties.",bill,passed_chamber,2026-09-30,,healthcare-ai|other,https://aithreads.org/laws/pa-hb1925-2025-112
+Pennsylvania,HB1925,"An Act amending Titles 35 (Health and Safety), 40 (Insurance) and 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, providing for artificial intelligence in facilities, for artificial intelligence use by insurers and for artificial intelligence use by MA or CHIP managed care plans; imposing duties on the Department of Health, the Insurance Department and the Department of Human Services; and imposing penalties.",bill,passed_chamber,2026-09-30,,healthcare-ai|high-risk-ai,https://aithreads.org/laws/pa-hb1925-2025-112
 United States,USCOURTS-cand-5_23-cv-03440-7,In re Google Generative AI Copyright Litigation,case,published,2026-09-29,,copyright,https://aithreads.org/laws/us-uscourts-cand-5-23-cv-03440-7-1577
 United States,SRES918,Establishing the Select Committee on Artificial Intelligence.,bill,in_committee,2026-09-29,,other,https://aithreads.org/laws/us-sres918-119-1096
 United States,HR10417,VA AI Transparency Act of 2026,bill,in_committee,2026-09-29,,government-use,https://aithreads.org/laws/us-hr10417-119-1032
 United States,S5576,Artificial Intelligence Risk Management and Security Act of 2026,bill,introduced,2026-09-29,,government-use|high-risk-ai,https://aithreads.org/laws/us-s5576-119-974
 California,AB1609,Customer service chatbots.,bill,signed,2026-09-28,2027-01-01,chatbots-disclosure,https://aithreads.org/laws/ca-ab1609-2025-1671
 United States,USCOURTS-cand-5_26-cv-00772-2,DOE v. X.AI Corp. et al,case,published,2026-09-28,,other,https://aithreads.org/laws/us-uscourts-cand-5-26-cv-00772-2-1534
-California,AB2025,Tenancy: digitally altered images: disclosure.,bill,signed,2026-09-27,2027-01-01,chatbots-disclosure|deepfakes,https://aithreads.org/laws/ca-ab2025-2025-1675
+California,AB2025,Tenancy: digitally altered images: disclosure.,bill,signed,2026-09-27,2027-01-01,chatbots-disclosure|deepfakes|other,https://aithreads.org/laws/ca-ab2025-2025-1675
 United States,HR10594,Reliable Artificial Intelligence Research Act of 2026,bill,in_committee,2026-09-25,,other,https://aithreads.org/laws/us-hr10594-119-1009
 United States,HR10567,AI Emergency Button Act,bill,in_committee,2026-09-24,,other,https://aithreads.org/laws/us-hr10567-119-1190
 United States,S5541,Cybersecurity and AI Board of Investigations Act of 2026,bill,introduced,2026-09-24,,other,https://aithreads.org/laws/us-s5541-119-1139
@@ -370,9 +375,9 @@ United States,S5417,AI Emergency Button Act,bill,introduced,2026-09-16,,other,ht
 United States,HR10362,Stop Rogue AI Act,bill,in_committee,2026-09-14,,other,https://aithreads.org/laws/us-hr10362-119-1082
 California,SB1276,Crimes: sexual exploitation of a child.,bill,signed,2026-09-10,2027-01-01,deepfakes,https://aithreads.org/laws/ca-sb1276-2025-1695
 California,SB1119,Companion chatbots: children’s safety.,bill,signed,2026-09-10,2027-07-01,chatbots-disclosure|high-risk-ai|privacy,https://aithreads.org/laws/ca-sb1119-2025-1693
-California,SB867,Toys: companion chatbots.,bill,signed,2026-09-10,2027-01-01,chatbots-disclosure|privacy,https://aithreads.org/laws/ca-sb867-2025-1686
-California,SB813,Independent verification organizations.,bill,signed,2026-09-09,2027-01-01,other,https://aithreads.org/laws/ca-sb813-2025-1685
-California,AB1405,Artificial intelligence: auditors: registration.,bill,signed,2026-09-09,2027-01-01,other,https://aithreads.org/laws/ca-ab1405-2025-1670
+California,SB867,Toys: companion chatbots.,bill,signed,2026-09-10,2027-01-01,chatbots-disclosure|other|privacy,https://aithreads.org/laws/ca-sb867-2025-1686
+California,SB813,Independent verification organizations.,bill,signed,2026-09-09,2027-01-01,government-use|high-risk-ai|other,https://aithreads.org/laws/ca-sb813-2025-1685
+California,AB1405,Artificial intelligence: auditors: registration.,bill,signed,2026-09-09,2027-01-01,high-risk-ai|other,https://aithreads.org/laws/ca-ab1405-2025-1670
 United States,HR10315,"AI Learning, Advancement, and Building Skills Act; AI LABS Act",bill,in_committee,2026-09-08,,other,https://aithreads.org/laws/us-hr10315-119-1053
 United States,HR9501,AI Tax Integrity Act of 2026,bill,in_committee,2026-09-08,,other,https://aithreads.org/laws/us-hr9501-119-735
 United States,USCOURTS-mnd-0_26-cv-03425-1,X.AI LLC v. Ellison,case,published,2026-09-04,,other,https://aithreads.org/laws/us-uscourts-mnd-0-26-cv-03425-1-1545
@@ -453,7 +458,7 @@ United States,USCOURTS-cand-3_24-cv-01451-43,In Re Mosaic LLM Litigation,case,pu
 United States,HR9686,Fostering Agricultural Research and Modernization through Artificial Intelligence Act of 2026; FARM AI Act of 2026,bill,in_committee,2026-07-14,,government-use|other,https://aithreads.org/laws/us-hr9686-119-934
 United States,USCOURTS-ca7-25-01673-0,"Robert Weissman, et al v. Clearview AI, Inc., et al",case,published,2026-07-13,,other|privacy,https://aithreads.org/laws/us-uscourts-ca7-25-01673-0-1570
 Illinois,SB3114,TRANSPARENCY IN DOWNCODING ACT,bill,signed,2026-07-10,2028-01-01,healthcare-ai|high-risk-ai,https://aithreads.org/laws/il-sb3114-2025-1758
-Illinois,SB2909,Teacher evaluations: limits on artificial intelligence tools,bill,signed,2026-07-10,2027-01-01,high-risk-ai|hiring|other,https://aithreads.org/laws/il-sb2909-2025-1640
+Illinois,SB2909,Teacher evaluations: limits on artificial intelligence tools,bill,signed,2026-07-10,2027-01-01,government-use|high-risk-ai|hiring|other,https://aithreads.org/laws/il-sb2909-2025-1640
 United States,USCOURTS-cand-3_24-cv-01451-42,In Re Mosaic LLM Litigation,case,published,2026-07-10,,copyright|other,https://aithreads.org/laws/us-uscourts-cand-3-24-cv-01451-42-1463
 United States,HR9619,People-First Chatbot Act,bill,in_committee,2026-07-09,,chatbots-disclosure,https://aithreads.org/laws/us-hr9619-119-1406
 United States,HR9632,Accelerating Innovation (AI) for Kids with Cancer Act,bill,in_committee,2026-07-09,,healthcare-ai,https://aithreads.org/laws/us-hr9632-119-1149
@@ -505,7 +510,7 @@ United States,USCOURTS-ca4-26-01749-1,"In re: Eleonora Zetteler, LLM",case,publi
 United States,HR9323,Department of Advanced Technology and Artificial Intelligence Act,bill,in_committee,2026-06-15,,government-use|other,https://aithreads.org/laws/us-hr9323-119-963
 Washington,SB5395,Making improvements to transparency and accountability in the prior authorization determination process.,bill,effective,2026-06-11,2026-06-11,healthcare-ai,https://aithreads.org/laws/wa-sb5395-2025-1921
 Washington,SB5105,Revised for 1st substitute: Concerning sexually explicit depictions of minors.,bill,effective,2026-06-11,2026-06-11,deepfakes,https://aithreads.org/laws/wa-sb5105-2025-1920
-United States,S4774,Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026,bill,introduced,2026-06-11,,deepfakes|government-use|other,https://aithreads.org/laws/us-s4774-119-1199
+United States,S4774,Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026,bill,introduced,2026-06-11,,deepfakes|government-use|other|privacy,https://aithreads.org/laws/us-s4774-119-1199
 United States,HR9279,Preventing AI Censorship Act,bill,in_committee,2026-06-11,,other,https://aithreads.org/laws/us-hr9279-119-1038
 United States,S4762,Generative AI Terrorism Risk Assessment Act,bill,introduced,2026-06-11,,other,https://aithreads.org/laws/us-s4762-119-1003
 United States,HR9285,Heat Emergency Assessment and Tracking using AI Act,bill,in_committee,2026-06-11,,government-use|high-risk-ai,https://aithreads.org/laws/us-hr9285-119-961
@@ -633,6 +638,7 @@ United States,USCOURTS-cand-3_24-cv-01451-27,In Re Mosaic LLM Litigation,case,pu
 New York,S8831,"Provides for the use of automated employment decision-making tools and artificial intelligence systems by a county, city, town, village, school district, board of cooperative educational services, county vocational education and extension board, district corporation, the state university of New York, the city university of New York, or community college; amends the effectiveness thereof.",bill,signed,2026-02-13,,government-use|high-risk-ai|hiring,https://aithreads.org/laws/ny-s8831-2025-1844
 United States,HR7576,AI Workforce Training Act,bill,in_committee,2026-02-13,,other,https://aithreads.org/laws/us-hr7576-119-372
 United States,S3888,Small Business Artificial Intelligence Training Act of 2026,bill,introduced,2026-02-12,,other,https://aithreads.org/laws/us-s3888-119-897
+Hawaii,HB1968,RELATING TO PERMITTING.,bill,in_committee,2026-02-11,,government-use|other,https://aithreads.org/laws/hi-hb1968-2026-1968
 United States,S3813,Copyright Labeling and Ethical AI Reporting Act; CLEAR Act,bill,introduced,2026-02-10,,copyright|government-use|other,https://aithreads.org/laws/us-s3813-119-411
 United States,USCOURTS-cand-3_25-cv-08862-3,In re Salesforce LLM Copyright Infringement Litigation,case,published,2026-02-09,,copyright,https://aithreads.org/laws/us-uscourts-cand-3-25-cv-08862-3-1525
 United States,S3809,AI Grand Challenges Act of 2026,bill,introduced,2026-02-09,,government-use|other,https://aithreads.org/laws/us-s3809-119-1090
@@ -643,7 +649,7 @@ United States,SRES598,"Condemning and calling for the reversal of President Dona
 Hawaii,HB2591,RELATING TO ARTIFICIAL INTELLIGENCE.,bill,in_committee,2026-02-02,,chatbots-disclosure|government-use,https://aithreads.org/laws/hi-hb2591-2026-1966
 United States,USCOURTS-cand-5_23-cv-03440-5,In re Google Generative AI Copyright Litigation,case,published,2026-02-02,,copyright,https://aithreads.org/laws/us-uscourts-cand-5-23-cv-03440-5-1579
 Virginia,HB1521,Digital innovation & infrastructure; establishing rights in digital property & technology resources.,bill,in_committee,2026-02-02,,government-use|high-risk-ai|other|privacy,https://aithreads.org/laws/va-hb1521-2027-152
-Hawaii,SB2687,Relating To Elections.,bill,enjoined,2026-01-30,,deepfakes,https://aithreads.org/laws/hi-sb2687-2024-1746
+Hawaii,SB2687,Relating To Elections.,bill,enjoined,2026-01-30,,chatbots-disclosure|deepfakes|government-use,https://aithreads.org/laws/hi-sb2687-2024-1746
 United States,HR7294,AI for Secure Networks Act,bill,in_committee,2026-01-30,,other,https://aithreads.org/laws/us-hr7294-119-904
 United States,USCOURTS-cand-3_25-cv-08862-2,In re Salesforce LLM Copyright Infringement Litigation,case,published,2026-01-26,,copyright,https://aithreads.org/laws/us-uscourts-cand-3-25-cv-08862-2-1526
 United States,USCOURTS-cand-3_24-cv-01451-25,In Re Mosaic LLM Litigation,case,published,2026-01-26,,copyright|other,https://aithreads.org/laws/us-uscourts-cand-3-24-cv-01451-25-1482
@@ -730,7 +736,7 @@ United States,HR6275,China AI Power Report Act,bill,in_committee,2025-11-21,,oth
 United States,S3269,Liquid Cooling for AI Act of 2025,bill,introduced,2025-11-20,,government-use|other,https://aithreads.org/laws/us-s3269-119-999
 United States,USCOURTS-cand-3_25-cv-07658-0,"Artificial Intelligence Industry Association, Inc. v. Parallel Domain, Inc.",case,published,2025-11-19,,other,https://aithreads.org/laws/us-uscourts-cand-3-25-cv-07658-0-1445
 United States,S3202,Advanced Artificial Intelligence Security Readiness Act of 2025,bill,introduced,2025-11-19,,government-use,https://aithreads.org/laws/us-s3202-119-1051
-United States,HR1736,Generative AI Terrorism Risk Assessment Act,bill,passed,2025-11-19,,other,https://aithreads.org/laws/us-hr1736-119-921
+United States,HR1736,Generative AI Terrorism Risk Assessment Act,bill,passed_chamber,2025-11-19,,other,https://aithreads.org/laws/us-hr1736-119-921
 United States,HR6159,Artificial Intelligence for Advancing Literacy and Learning Act; AI for ALL Act,bill,in_committee,2025-11-19,,copyright|healthcare-ai|other|privacy,https://aithreads.org/laws/us-hr6159-119-696
 United States,HR6077,Healthcare Education in AI Literacy Act; HEAL-AI Act,bill,in_committee,2025-11-18,,healthcare-ai,https://aithreads.org/laws/us-hr6077-119-771
 United States,USCOURTS-cand-3_25-mc-80299-1,"In Re Application of X AI LLC for Subpoena to OpenAI, Inc., OpenAI Global, LLC and OpenAI Opco, LLC",case,published,2025-11-11,,copyright,https://aithreads.org/laws/us-uscourts-cand-3-25-mc-80299-1-1555
@@ -877,6 +883,7 @@ Kentucky,SB4,AN ACT relating to protection of information and declaring an emerg
 United States,USCOURTS-cand-3_23-cv-00201-4,Andersen et al v. Stability AI Ltd. et al,case,published,2025-03-19,,copyright,https://aithreads.org/laws/us-uscourts-cand-3-23-cv-00201-4-1538
 Mississippi,SB2426,Artificial Intelligence Task Force; create and prescribe responsibilities of.,bill,signed,2025-03-18,,government-use|other,https://aithreads.org/laws/ms-sb2426-2025-1811
 United States,HR1941,Preventing Deepfakes of Intimate Images Act,bill,in_committee,2025-03-06,,copyright|deepfakes|government-use|other|privacy,https://aithreads.org/laws/us-hr1941-119-887
+Hawaii,HB546,RELATING TO ARTIFICIAL INTELLIGENCE.,bill,passed_chamber,2025-02-28,,other,https://aithreads.org/laws/hi-hb546-2026-1969
 United States,HR1694,AI Accountability Act,bill,in_committee,2025-02-27,,government-use|other,https://aithreads.org/laws/us-hr1694-119-258
 Arkansas,HB1071,"To Amend The Frank Broyles Publicity Rights Protection Act Of 2016; And To Provide Protections For An Individual Whose Photograph, Voice, Or Likeness Is Reproduced Through Means Of Artificial Intelligence And Used Commercially.",bill,signed,2025-02-25,,copyright|deepfakes|other,https://aithreads.org/laws/ar-hb1071-2025-1656
 United States,USCOURTS-cand-3_24-cv-01451-1,In Re Mosaic LLM Litigation,case,published,2025-02-18,,copyright|other,https://aithreads.org/laws/us-uscourts-cand-3-24-cv-01451-1-1499
@@ -922,7 +929,7 @@ California,AB2905,Telecommunications: automatic dialing-announcing devices: arti
 California,AB2839,Elections: deceptive media in advertisements.,bill,signed,2024-09-17,,deepfakes|other,https://aithreads.org/laws/ca-ab2839-2023-1705
 California,AB2655,Defending Democracy from Deepfake Deception Act of 2024.,bill,signed,2024-09-17,,deepfakes|other,https://aithreads.org/laws/ca-ab2655-2023-1704
 California,AB2602,Contracts against public policy: personal or professional services: digital replicas.,bill,signed,2024-09-17,,copyright|deepfakes|other,https://aithreads.org/laws/ca-ab2602-2023-1703
-California,AB2355,Political Reform Act of 1974: political advertisements: artificial intelligence.,bill,signed,2024-09-17,,chatbots-disclosure|deepfakes,https://aithreads.org/laws/ca-ab2355-2023-1701
+California,AB2355,Political Reform Act of 1974: political advertisements: artificial intelligence.,bill,signed,2024-09-17,,chatbots-disclosure|deepfakes|government-use,https://aithreads.org/laws/ca-ab2355-2023-1701
 California,AB1836,Use of likeness: digital replica.,bill,signed,2024-09-17,,copyright|deepfakes,https://aithreads.org/laws/ca-ab1836-2023-1699
 United States,USCOURTS-cand-3_23-cv-00201-2,Andersen et al v. Stability AI Ltd. et al,case,published,2024-08-12,,copyright,https://aithreads.org/laws/us-uscourts-cand-3-23-cv-00201-2-1542
 Illinois,HB4762,Digital Voice and Likeness Protection Act,bill,effective,2024-08-09,2024-08-09,copyright|deepfakes,https://aithreads.org/laws/il-hb4762-2023-1763
